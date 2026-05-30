@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ganesh Santosh Markole | Certified Professional Coder (CPC)</title>
+<meta name="description" content="AAPC-certified medical coder specializing in ICD-10-CM, CPT, HCPCS Level II, HCC Risk Adjustment Coding, HIPAA compliance, and medical documentation review.">
+<meta name="keywords" content="Medical Coder, CPC, AAPC, ICD-10, CPT, HCPCS, HCC Coding, Risk Adjustment Coding, Medical Billing, HIPAA Compliance, Healthcare Documentation">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+--navy:#0B1F3A;
+--navy-mid:#1A3A5C;
+--navy-light:#2C5F8A;
+--teal:#0E7490;
+--teal-light:#06B6D4;
+--teal-pale:#E0F7FA;
+--cream:#F8F6F1;
+--white:#FFFFFF;
+--gray-100:#F3F4F6;
+--gray-200:#E5E7EB;
+--gray-400:#9CA3AF;
+--gray-600:#4B5563;
+--gray-800:#1F2937;
+--gold:#C9A84C;
+--font-display:'Cormorant Garamond',serif;
+--font-body:'DM Sans',sans-serif;
+--font-mono:'DM Mono',monospace;
+}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-body);background:var(--white);color:var(--gray-800);line-height:1.7;overflow-x:hidden}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(11,31,58,0.96);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,0.08);padding:0 2rem}
+.nav-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:68px}
+.nav-brand{font-family:var(--font-display);font-size:1.2rem;font-weight:600;color:var(--white);letter-spacing:0.02em}
+.nav-brand span{color:var(--teal-light)}
+.nav-links{display:flex;gap:2rem;list-style:none}
+.nav-links a{color:rgba(255,255,255,0.75);text-decoration:none;font-size:0.82rem;font-weight:500;letter-spacing:0.06em;text-transform:uppercase;transition:color 0.2s}
+.nav-links a:hover{color:var(--teal-light)}
+.nav-cta{background:var(--teal);color:white;padding:0.45rem 1.2rem;border-radius:4px;font-size:0.8rem;font-weight:600;text-decoration:none;letter-spacing:0.04em;transition:background 0.2s}
+.nav-cta:hover{background:var(--teal-light)}
+
+/* HERO */
+.hero{min-height:100vh;background:linear-gradient(160deg,var(--navy) 0%,var(--navy-mid) 55%,#0D3D5C 100%);display:flex;align-items:center;padding:120px 2rem 80px;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-200px;right:-200px;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,rgba(14,116,144,0.15) 0%,transparent 70%);pointer-events:none}
+.hero::after{content:'';position:absolute;bottom:-100px;left:-100px;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(6,182,212,0.08) 0%,transparent 70%);pointer-events:none}
+.hero-inner{max-width:1200px;margin:0 auto;width:100%;display:grid;grid-template-columns:1fr 420px;gap:4rem;align-items:center}
+.hero-badge{display:inline-flex;align-items:center;gap:0.5rem;background:rgba(14,116,144,0.2);border:1px solid rgba(6,182,212,0.3);color:var(--teal-light);padding:0.4rem 1rem;border-radius:2px;font-size:0.75rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:1.5rem}
+.hero-badge::before{content:'';width:6px;height:6px;background:var(--teal-light);border-radius:50%;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.4}}
+.hero h1{font-family:var(--font-display);font-size:3.2rem;font-weight:600;color:var(--white);line-height:1.15;margin-bottom:1.5rem;letter-spacing:0.01em}
+.hero h1 em{font-style:normal;color:var(--teal-light)}
+.hero-sub{font-size:1rem;color:rgba(255,255,255,0.65);line-height:1.8;margin-bottom:2rem;max-width:540px}
+.hero-btns{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:3rem}
+.btn-primary{background:var(--teal);color:white;padding:0.75rem 2rem;border-radius:4px;text-decoration:none;font-weight:600;font-size:0.9rem;letter-spacing:0.04em;transition:all 0.2s;border:2px solid var(--teal)}
+.btn-primary:hover{background:var(--teal-light);border-color:var(--teal-light)}
+.btn-outline{background:transparent;color:white;padding:0.75rem 2rem;border-radius:4px;text-decoration:none;font-weight:600;font-size:0.9rem;letter-spacing:0.04em;border:2px solid rgba(255,255,255,0.3);transition:all 0.2s}
+.btn-outline:hover{border-color:rgba(255,255,255,0.7);background:rgba(255,255,255,0.05)}
+.hero-stats{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.1);border-radius:8px;overflow:hidden}
+.stat-card{background:rgba(11,31,58,0.6);padding:1.25rem 1.5rem;text-align:center}
+.stat-icon{font-size:1.4rem;margin-bottom:0.4rem}
+.stat-label{font-size:0.72rem;color:rgba(255,255,255,0.5);letter-spacing:0.08em;text-transform:uppercase;font-weight:500}
+.stat-value{font-family:var(--font-display);font-size:1rem;font-weight:600;color:var(--white);margin-top:0.2rem}
+.stat-card.hl{background:rgba(14,116,144,0.25)}
+
+/* SECTIONS */
+section{padding:6rem 2rem}
+.container{max-width:1200px;margin:0 auto}
+.section-label{font-size:0.72rem;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:var(--teal);margin-bottom:0.75rem}
+.section-title{font-family:var(--font-display);font-size:2.6rem;font-weight:600;color:var(--navy);line-height:1.2;margin-bottom:1rem}
+.section-divider{width:48px;height:3px;background:var(--teal);margin-bottom:2.5rem}
+
+/* ABOUT */
+.about{background:var(--cream)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start}
+.about-text p{color:var(--gray-600);line-height:1.85;margin-bottom:1rem;font-size:0.97rem}
+.about-pillars{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:2rem}
+.pillar{background:white;padding:1.25rem;border-left:3px solid var(--teal);border-radius:0 6px 6px 0}
+.pillar-title{font-weight:600;color:var(--navy);font-size:0.88rem;margin-bottom:0.2rem}
+.pillar-text{font-size:0.8rem;color:var(--gray-400)}
+.about-card{background:var(--navy);color:white;padding:2.5rem;border-radius:8px;position:sticky;top:100px}
+.about-card-name{font-family:var(--font-display);font-size:1.8rem;font-weight:600;margin-bottom:0.25rem}
+.about-card-title{font-size:0.8rem;color:rgba(255,255,255,0.55);letter-spacing:0.05em;margin-bottom:2rem;text-transform:uppercase}
+.about-tag-row{display:flex;flex-wrap:wrap;gap:0.5rem;margin-bottom:1.5rem}
+.tag{background:rgba(14,116,144,0.25);border:1px solid rgba(6,182,212,0.25);color:var(--teal-light);padding:0.3rem 0.75rem;border-radius:2px;font-size:0.72rem;font-weight:500;letter-spacing:0.04em}
+.about-contact-row{border-top:1px solid rgba(255,255,255,0.1);padding-top:1.5rem;margin-top:0.5rem}
+.contact-item{display:flex;align-items:center;gap:0.75rem;margin-bottom:0.75rem;font-size:0.85rem;color:rgba(255,255,255,0.7)}
+.contact-item a{color:rgba(255,255,255,0.7);text-decoration:none}
+.contact-dot{width:6px;height:6px;background:var(--teal-light);border-radius:50%;flex-shrink:0}
+.hipaa-badge{background:rgba(14,116,144,0.15);border:1px solid rgba(6,182,212,0.2);border-radius:4px;padding:0.75rem 1rem;margin-top:1rem;font-size:0.78rem;color:var(--teal-light);text-align:center;letter-spacing:0.04em}
+
+/* EXPERIENCE */
+.exp-header{margin-bottom:3rem}
+.exp-card{background:white;border:1px solid var(--gray-200);border-radius:8px;overflow:hidden;box-shadow:0 2px 24px rgba(11,31,58,0.06)}
+.exp-card-top{background:var(--navy);padding:2rem 2.5rem;display:flex;justify-content:space-between;align-items:flex-start}
+.exp-role{font-family:var(--font-display);font-size:1.8rem;font-weight:600;color:white}
+.exp-company{font-size:0.85rem;color:rgba(255,255,255,0.55);letter-spacing:0.04em;margin-top:0.3rem}
+.exp-period{background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.12);padding:0.4rem 1rem;border-radius:4px;font-size:0.78rem;color:rgba(255,255,255,0.6);font-family:var(--font-mono);white-space:nowrap}
+.exp-card-body{padding:2.5rem}
+.resp-label{font-size:0.72rem;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:var(--teal);margin-bottom:1.25rem}
+.resp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+.resp-item{display:flex;gap:0.75rem;padding:1rem 1.25rem;background:var(--gray-100);border-radius:6px;border-left:3px solid var(--teal)}
+.resp-num{font-family:var(--font-mono);font-size:0.72rem;color:var(--teal);font-weight:500;padding-top:2px;flex-shrink:0}
+.resp-text{font-size:0.86rem;color:var(--gray-600);line-height:1.6}
+
+/* CERTIFICATIONS */
+.certs{background:var(--navy);color:white}
+.certs .section-label{color:var(--teal-light)}
+.certs .section-title{color:white}
+.certs .section-divider{background:var(--teal-light)}
+.cert-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem}
+.cert-card{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.1);border-radius:8px;padding:2rem;transition:border-color 0.2s}
+.cert-card:hover{border-color:rgba(6,182,212,0.4)}
+.cert-card.main{border-color:rgba(6,182,212,0.3);background:rgba(14,116,144,0.12)}
+.cert-icon{width:48px;height:48px;background:rgba(6,182,212,0.1);border:1px solid rgba(6,182,212,0.2);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:1.3rem;margin-bottom:1.25rem}
+.cert-name{font-family:var(--font-display);font-size:1.3rem;font-weight:600;color:white;margin-bottom:0.25rem}
+.cert-issuer{font-size:0.78rem;color:rgba(255,255,255,0.45);letter-spacing:0.06em;text-transform:uppercase;margin-bottom:1.25rem}
+.cert-meta{display:flex;flex-wrap:wrap;gap:0.5rem}
+.cert-tag{background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);color:rgba(255,255,255,0.6);padding:0.25rem 0.7rem;border-radius:2px;font-size:0.72rem;font-family:var(--font-mono)}
+.cert-tag.green{background:rgba(16,185,129,0.15);border-color:rgba(16,185,129,0.3);color:#34D399}
+.cert-competencies{margin-top:1.25rem;padding-top:1.25rem;border-top:1px solid rgba(255,255,255,0.08);font-size:0.8rem;color:rgba(255,255,255,0.45);line-height:1.7}
+
+/* SKILLS */
+.skills{background:var(--cream)}
+.skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.5rem}
+.skill-cat{background:white;border-radius:8px;padding:1.75rem;border:1px solid var(--gray-200)}
+.skill-cat-icon{font-size:1.5rem;margin-bottom:0.75rem}
+.skill-cat-name{font-weight:600;color:var(--navy);font-size:0.9rem;letter-spacing:0.04em;text-transform:uppercase;margin-bottom:1rem;padding-bottom:0.75rem;border-bottom:2px solid var(--teal-pale)}
+.skill-items{display:flex;flex-direction:column;gap:0.5rem}
+.skill-item{display:flex;align-items:center;gap:0.6rem;font-size:0.84rem;color:var(--gray-600)}
+.skill-dot{width:5px;height:5px;background:var(--teal);border-radius:50%;flex-shrink:0}
+
+/* EDUCATION */
+.edu-timeline{position:relative;padding-left:2rem}
+.edu-timeline::before{content:'';position:absolute;left:0;top:12px;bottom:12px;width:2px;background:linear-gradient(to bottom,var(--teal),var(--navy))}
+.edu-item{position:relative;margin-bottom:2.5rem}
+.edu-item::before{content:'';position:absolute;left:-2.42rem;top:10px;width:12px;height:12px;border-radius:50%;background:var(--teal);border:2px solid white;box-shadow:0 0 0 3px var(--teal-pale)}
+.edu-year{font-family:var(--font-mono);font-size:0.78rem;color:var(--teal);font-weight:500;letter-spacing:0.06em;margin-bottom:0.3rem}
+.edu-degree{font-family:var(--font-display);font-size:1.25rem;font-weight:600;color:var(--navy);margin-bottom:0.2rem}
+.edu-inst{font-size:0.86rem;color:var(--gray-600);margin-bottom:0.15rem}
+.edu-univ{font-size:0.78rem;color:var(--gray-400)}
+
+/* STRENGTHS */
+.strengths-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.strength-card{padding:1.5rem;border:1px solid var(--gray-200);border-radius:8px;background:white;transition:border-color 0.2s,box-shadow 0.2s}
+.strength-card:hover{border-color:var(--teal);box-shadow:0 4px 20px rgba(14,116,144,0.08)}
+.strength-icon{font-size:1.4rem;margin-bottom:0.75rem}
+.strength-name{font-weight:600;color:var(--navy);font-size:0.9rem;margin-bottom:0.4rem}
+.strength-text{font-size:0.8rem;color:var(--gray-400);line-height:1.6}
+
+/* HIPAA */
+.hipaa{background:linear-gradient(135deg,var(--navy) 0%,#0D3D5C 100%);color:white;position:relative;overflow:hidden}
+.hipaa::before{content:'HIPAA';position:absolute;right:-2rem;top:50%;transform:translateY(-50%);font-family:var(--font-display);font-size:14rem;font-weight:700;color:rgba(255,255,255,0.02);letter-spacing:-0.05em;pointer-events:none;user-select:none}
+.hipaa .section-label{color:var(--teal-light)}
+.hipaa .section-title{color:white}
+.hipaa .section-divider{background:var(--teal-light)}
+.hipaa-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem}
+.hipaa-item{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:8px;padding:1.75rem;border-top:3px solid var(--teal)}
+.hipaa-item-icon{font-size:1.5rem;margin-bottom:0.75rem}
+.hipaa-item-title{font-weight:600;color:white;font-size:0.95rem;margin-bottom:0.5rem}
+.hipaa-item-text{font-size:0.84rem;color:rgba(255,255,255,0.5);line-height:1.7}
+.hipaa-disclaimer{margin-top:3rem;padding:1.5rem 2rem;background:rgba(14,116,144,0.12);border:1px solid rgba(6,182,212,0.2);border-radius:6px;font-size:0.83rem;color:rgba(255,255,255,0.55);text-align:center;line-height:1.8}
+
+/* CONTACT */
+.contact{background:var(--cream)}
+.contact-grid{display:grid;grid-template-columns:1fr 420px;gap:4rem}
+.contact-form-card{background:white;border:1px solid var(--gray-200);border-radius:8px;padding:2.5rem}
+.form-group{margin-bottom:1.25rem}
+.form-label{font-size:0.8rem;font-weight:600;color:var(--navy);letter-spacing:0.06em;text-transform:uppercase;display:block;margin-bottom:0.5rem}
+.form-input{width:100%;padding:0.75rem 1rem;border:1px solid var(--gray-200);border-radius:4px;font-family:var(--font-body);font-size:0.9rem;color:var(--gray-800);transition:border-color 0.2s;outline:none;background:white}
+.form-input:focus{border-color:var(--teal)}
+textarea.form-input{resize:vertical;min-height:120px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.btn-submit{background:var(--navy);color:white;border:none;padding:0.85rem 2.5rem;border-radius:4px;font-family:var(--font-body);font-size:0.9rem;font-weight:600;cursor:pointer;letter-spacing:0.04em;transition:background 0.2s;width:100%}
+.btn-submit:hover{background:var(--navy-light)}
+.contact-info{padding-top:0.5rem}
+.contact-info-title{font-family:var(--font-display);font-size:1.5rem;font-weight:600;color:var(--navy);margin-bottom:0.5rem}
+.contact-info-sub{font-size:0.9rem;color:var(--gray-400);margin-bottom:2rem;line-height:1.7}
+.contact-info-item{display:flex;gap:1rem;margin-bottom:1.5rem;align-items:flex-start}
+.contact-info-icon{width:42px;height:42px;background:var(--teal-pale);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0}
+.contact-info-label{font-size:0.72rem;text-transform:uppercase;letter-spacing:0.08em;font-weight:600;color:var(--gray-400);margin-bottom:0.2rem}
+.contact-info-value{font-size:0.9rem;color:var(--gray-800);font-weight:500}
+.contact-info-value a{color:var(--gray-800);text-decoration:none}
+
+/* FOOTER */
+footer{background:var(--navy);color:white;padding:3rem 2rem}
+.footer-inner{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}
+.footer-name{font-family:var(--font-display);font-size:1.3rem;font-weight:600}
+.footer-cred{font-size:0.78rem;color:rgba(255,255,255,0.45);margin-top:0.2rem}
+.footer-statement{font-size:0.82rem;color:rgba(255,255,255,0.4);font-style:italic;max-width:400px;text-align:right;line-height:1.6}
+.footer-bottom{max-width:1200px;margin:1.5rem auto 0;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,0.08);display:flex;justify-content:space-between;font-size:0.75rem;color:rgba(255,255,255,0.25);flex-wrap:wrap;gap:0.5rem}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .hero-inner{grid-template-columns:1fr;gap:3rem}
+  .hero-stats{max-width:480px}
+  .about-grid{grid-template-columns:1fr}
+  .about-card{position:static}
+  .contact-grid{grid-template-columns:1fr}
+  .footer-statement{text-align:left}
+  .exp-card-top{flex-direction:column;gap:1rem}
+  .nav-links{display:none}
+}
+@media(max-width:600px){
+  .hero h1{font-size:2.2rem}
+  .section-title{font-size:2rem}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .form-row{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <div class="nav-brand">Ganesh <span>Markole</span></div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#hipaa">Compliance</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Contact Me</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-inner">
+    <div>
+      <div class="hero-badge">&#9679; AAPC Member #02337863 — Verified CPC</div>
+      <h1>Certified Professional Coder (CPC) Delivering Accurate, <em>Compliant</em>, and Audit-Ready Medical Coding Solutions</h1>
+      <p class="hero-sub">AAPC-certified medical coding professional specializing in ICD-10-CM, CPT, HCPCS Level II, and HCC Risk Adjustment Coding with a strong commitment to HIPAA compliance and coding accuracy.</p>
+      <div class="hero-btns">
+        <a href="#experience" class="btn-primary">View Experience</a>
+        <a href="#contact" class="btn-outline">Contact Me</a>
+      </div>
+    </div>
+    <div>
+      <div class="hero-stats">
+        <div class="stat-card hl">
+          <div class="stat-icon">🏅</div>
+          <div class="stat-label">Status</div>
+          <div class="stat-value">CPC Certified</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">📋</div>
+          <div class="stat-label">Experience</div>
+          <div class="stat-value">6+ Months</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">💊</div>
+          <div class="stat-label">Coding Systems</div>
+          <div class="stat-value">ICD-10 / CPT / HCPCS</div>
+        </div>
+        <div class="stat-card hl">
+          <div class="stat-icon">🔒</div>
+          <div class="stat-label">Compliance</div>
+          <div class="stat-value">HIPAA Compliant</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div>
+        <div class="section-label">Professional Profile</div>
+        <h2 class="section-title">Results-Driven Medical Coding Specialist</h2>
+        <div class="section-divider"></div>
+        <p class="about-text">Results-driven pharmacy graduate and AAPC-certified medical coder with expertise in medical documentation review, coding accuracy, compliance standards, revenue cycle support, and risk adjustment coding.</p>
+        <p class="about-text">With a clinical foundation from a B.Pharm degree from Swami Ramanand Teerth Marathwada University and a rigorous AAPC certification at 85%, Ganesh brings both medical science understanding and technical coding precision to every assignment.</p>
+        <p class="about-text">His deep understanding of anatomy, physiology, and clinical documentation, combined with unwavering adherence to HIPAA regulations, makes him a reliable asset for any healthcare organisation focused on compliance, audit readiness, and revenue integrity.</p>
+        <div class="about-pillars">
+          <div class="pillar"><div class="pillar-title">Clinical Background</div><div class="pillar-text">B.Pharm in Pharmacy Sciences</div></div>
+          <div class="pillar"><div class="pillar-title">Coding Precision</div><div class="pillar-text">ICD-10, CPT, HCPCS, HCC</div></div>
+          <div class="pillar"><div class="pillar-title">HIPAA Compliance</div><div class="pillar-text">PHI confidentiality & security</div></div>
+          <div class="pillar"><div class="pillar-title">Analytical Mindset</div><div class="pillar-text">Documentation review & auditing</div></div>
+        </div>
+      </div>
+      <div>
+        <div class="about-card">
+          <div class="about-card-name">Ganesh Santosh Markole</div>
+          <div class="about-card-title">Certified Professional Coder (CPC)</div>
+          <div class="about-tag-row">
+            <span class="tag">ICD-10-CM</span>
+            <span class="tag">CPT</span>
+            <span class="tag">HCPCS</span>
+            <span class="tag">HCC Coding</span>
+            <span class="tag">Risk Adjustment</span>
+            <span class="tag">HIPAA</span>
+          </div>
+          <div class="about-contact-row">
+            <div class="contact-item"><span class="contact-dot"></span>gsmarkole55@gmail.com</div>
+            <div class="contact-item"><span class="contact-dot"></span>+91-8459288585</div>
+            <div class="contact-item"><span class="contact-dot"></span>AAPC Member ID: 02337863</div>
+            <div class="contact-item"><span class="contact-dot"></span>Languages: English, Hindi, Marathi</div>
+          </div>
+          <div class="hipaa-badge">✔ PHI Handling Trained &nbsp;|&nbsp; ✔ HIPAA Compliant</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" style="padding:6rem 2rem;background:white">
+  <div class="container">
+    <div class="exp-header">
+      <div class="section-label">Professional Experience</div>
+      <h2 class="section-title">Work History</h2>
+      <div class="section-divider"></div>
+    </div>
+    <div class="exp-card">
+      <div class="exp-card-top">
+        <div>
+          <div class="exp-role">Medical Coder</div>
+          <div class="exp-company">Medcode Services &nbsp;·&nbsp; 6 Months</div>
+        </div>
+        <div class="exp-period">Aug 2025 – Present</div>
+      </div>
+      <div class="exp-card-body">
+        <div class="resp-label">Roles &amp; Responsibilities</div>
+        <div class="resp-grid">
+          <div class="resp-item"><span class="resp-num">01</span><span class="resp-text">Assign accurate ICD-10-CM, CPT, and HCPCS Level II codes to physician and outpatient medical records, ensuring compliance with AHA Official Coding Guidelines.</span></div>
+          <div class="resp-item"><span class="resp-num">02</span><span class="resp-text">Conduct thorough review of EOBs, medical charts, and clinical documentation to validate diagnoses and procedure codes before claim submission.</span></div>
+          <div class="resp-item"><span class="resp-num">03</span><span class="resp-text">Apply HCC (Hierarchical Condition Category) risk adjustment coding for Medicare Advantage plans, accurately capturing chronic conditions to ensure appropriate reimbursement.</span></div>
+          <div class="resp-item"><span class="resp-num">04</span><span class="resp-text">Ensure strict compliance with HIPAA Privacy and Security Rules — handle PHI with the highest level of confidentiality on a need-to-know basis.</span></div>
+          <div class="resp-item"><span class="resp-num">05</span><span class="resp-text">Collaborate with billing teams to resolve coding discrepancies, reduce claim denials, and optimise revenue cycle workflows.</span></div>
+          <div class="resp-item"><span class="resp-num">06</span><span class="resp-text">Maintain up-to-date knowledge of payer guidelines, CMS coding updates, and AAPC standards to reflect current regulatory requirements.</span></div>
+          <div class="resp-item"><span class="resp-num">07</span><span class="resp-text">Perform quality audits on coded records to identify documentation gaps, coding errors, or compliance risks; report findings to the compliance officer as required.</span></div>
+          <div class="resp-item"><span class="resp-num">08</span><span class="resp-text">Document coding decisions clearly in the practice management system, maintaining a complete, auditable trail of all PHI interactions per HIPAA mandate.</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section class="certs" id="certifications">
+  <div class="container">
+    <div class="section-label">Credentials</div>
+    <h2 class="section-title">Certifications</h2>
+    <div class="section-divider"></div>
+    <div class="cert-grid">
+      <div class="cert-card main">
+        <div class="cert-icon">🏅</div>
+        <div class="cert-name">Certified Professional Coder (CPC)</div>
+        <div class="cert-issuer">AAPC — American Academy of Professional Coders</div>
+        <div class="cert-meta">
+          <span class="cert-tag green">Score: 85%</span>
+          <span class="cert-tag">Year: 2025</span>
+          <span class="cert-tag">ID: 02337863</span>
+        </div>
+        <div class="cert-competencies">Competencies: ICD-10-CM · CPT · HCPCS · Medical Terminology · Anatomy &amp; Physiology · HIPAA Compliance · Revenue Cycle · Reimbursement Methodologies</div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon">📘</div>
+        <div class="cert-name">ICD-10-CM Certified</div>
+        <div class="cert-issuer">International Classification of Diseases</div>
+        <div class="cert-meta">
+          <span class="cert-tag">Diagnosis Coding</span>
+          <span class="cert-tag">Clinical Documentation</span>
+        </div>
+        <div class="cert-competencies">Systematic coding of diseases, signs, symptoms, and external causes for billing and statistical reporting.</div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon">⚕️</div>
+        <div class="cert-name">CPT &amp; HCPCS Certified</div>
+        <div class="cert-issuer">Current Procedural Terminology</div>
+        <div class="cert-meta">
+          <span class="cert-tag">Procedures</span>
+          <span class="cert-tag">Services</span>
+          <span class="cert-tag">Equipment</span>
+        </div>
+        <div class="cert-competencies">Coding of medical procedures, physician services, and durable medical equipment with payer-specific guidelines adherence.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="skills" id="skills">
+  <div class="container">
+    <div class="section-label">Core Competencies</div>
+    <h2 class="section-title">Skills &amp; Expertise</h2>
+    <div class="section-divider"></div>
+    <div class="skills-grid">
+      <div class="skill-cat">
+        <div class="skill-cat-icon">🩺</div>
+        <div class="skill-cat-name">Medical Coding</div>
+        <div class="skill-items">
+          <div class="skill-item"><span class="skill-dot"></span>ICD-10-CM</div>
+          <div class="skill-item"><span class="skill-dot"></span>CPT</div>
+          <div class="skill-item"><span class="skill-dot"></span>HCPCS Level II</div>
+          <div class="skill-item"><span class="skill-dot"></span>HCC / Risk Adjustment Coding</div>
+        </div>
+      </div>
+      <div class="skill-cat">
+        <div class="skill-cat-icon">🔒</div>
+        <div class="skill-cat-name">Compliance</div>
+        <div class="skill-items">
+          <div class="skill-item"><span class="skill-dot"></span>HIPAA Privacy Rules</div>
+          <div class="skill-item"><span class="skill-dot"></span>HIPAA Security Rules</div>
+          <div class="skill-item"><span class="skill-dot"></span>PHI Protection</div>
+          <div class="skill-item"><span class="skill-dot"></span>Medical Billing Compliance</div>
+          <div class="skill-item"><span class="skill-dot"></span>AHA Coding Guidelines</div>
+        </div>
+      </div>
+      <div class="skill-cat">
+        <div class="skill-cat-icon">🔬</div>
+        <div class="skill-cat-name">Clinical Knowledge</div>
+        <div class="skill-items">
+          <div class="skill-item"><span class="skill-dot"></span>Medical Terminology</div>
+          <div class="skill-item"><span class="skill-dot"></span>Anatomy &amp; Physiology</div>
+          <div class="skill-item"><span class="skill-dot"></span>Clinical Documentation Review</div>
+          <div class="skill-item"><span class="skill-dot"></span>EOB Validation</div>
+        </div>
+      </div>
+      <div class="skill-cat">
+        <div class="skill-cat-icon">💻</div>
+        <div class="skill-cat-name">Technology &amp; Analytics</div>
+        <div class="skill-items">
+          <div class="skill-item"><span class="skill-dot"></span>MS Excel</div>
+          <div class="skill-item"><span class="skill-dot"></span>MS Office</div>
+          <div class="skill-item"><span class="skill-dot"></span>Coding Software</div>
+          <div class="skill-item"><span class="skill-dot"></span>Data Analysis</div>
+          <div class="skill-item"><span class="skill-dot"></span>Audit Documentation</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section style="padding:6rem 2rem;background:white" id="education">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start">
+      <div>
+        <div class="section-label">Academic Background</div>
+        <h2 class="section-title">Education</h2>
+        <div class="section-divider"></div>
+        <div class="edu-timeline">
+          <div class="edu-item">
+            <div class="edu-year">2020 – 2025</div>
+            <div class="edu-degree">Bachelor of Pharmacy (B.Pharm)</div>
+            <div class="edu-inst">SVP College of Pharmacy, Hatta</div>
+            <div class="edu-univ">Swami Ramanand Teerth Marathwada University</div>
+          </div>
+          <div class="edu-item">
+            <div class="edu-year">2018 – 2020</div>
+            <div class="edu-degree">Higher Secondary Certificate (HSC)</div>
+            <div class="edu-inst">Hu. Baherji Smarak Mahavidyalaya</div>
+          </div>
+          <div class="edu-item">
+            <div class="edu-year">2018</div>
+            <div class="edu-degree">Secondary School Certificate (SSC)</div>
+            <div class="edu-inst">Shri Siddheshwar Vidyalay</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="section-label">Personal Qualities</div>
+        <h2 class="section-title">Strengths</h2>
+        <div class="section-divider"></div>
+        <div class="strengths-grid" style="grid-template-columns:1fr 1fr">
+          <div class="strength-card"><div class="strength-icon">🎯</div><div class="strength-name">Coding Accuracy</div><div class="strength-text">Precision-first approach to every record</div></div>
+          <div class="strength-card"><div class="strength-icon">⚖️</div><div class="strength-name">Compliance Focus</div><div class="strength-text">Deep adherence to regulatory standards</div></div>
+          <div class="strength-card"><div class="strength-icon">🔐</div><div class="strength-name">PHI Confidentiality</div><div class="strength-text">Rigorous patient data protection</div></div>
+          <div class="strength-card"><div class="strength-icon">🧠</div><div class="strength-name">Analytical Thinking</div><div class="strength-text">Clinical data interpretation skills</div></div>
+          <div class="strength-card"><div class="strength-icon">📚</div><div class="strength-name">Continuous Learning</div><div class="strength-text">Adapts quickly to CMS updates</div></div>
+          <div class="strength-card"><div class="strength-icon">🤝</div><div class="strength-name">Team Collaboration</div><div class="strength-text">Works effectively with billing teams</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HIPAA -->
+<section class="hipaa" id="hipaa">
+  <div class="container">
+    <div class="section-label">Regulatory Commitment</div>
+    <h2 class="section-title">HIPAA &amp; Compliance</h2>
+    <div class="section-divider"></div>
+    <div class="hipaa-grid">
+      <div class="hipaa-item"><div class="hipaa-item-icon">🔒</div><div class="hipaa-item-title">HIPAA Privacy Rule</div><div class="hipaa-item-text">Full awareness of the Privacy Rule requirements governing the use and disclosure of Protected Health Information (PHI) in all coding activities.</div></div>
+      <div class="hipaa-item"><div class="hipaa-item-icon">🛡️</div><div class="hipaa-item-title">PHI Confidentiality</div><div class="hipaa-item-text">Access to patient information strictly on a need-to-know basis. Zero tolerance for unauthorized disclosure or misuse of medical records.</div></div>
+      <div class="hipaa-item"><div class="hipaa-item-icon">📋</div><div class="hipaa-item-title">Ethical Coding Practices</div><div class="hipaa-item-text">Committed to AAPC Code of Ethics — no upcoding, no unbundling, no fraudulent billing practices. Accuracy and honesty in every coded encounter.</div></div>
+      <div class="hipaa-item"><div class="hipaa-item-icon">📜</div><div class="hipaa-item-title">Regulatory Adherence</div><div class="hipaa-item-text">Current knowledge of CMS guidelines, OIG compliance program guidance, and payer-specific policies to ensure all claims meet regulatory standards.</div></div>
+      <div class="hipaa-item"><div class="hipaa-item-icon">📂</div><div class="hipaa-item-title">Documentation Integrity</div><div class="hipaa-item-text">Maintains a complete and auditable documentation trail for all coding decisions, supporting both internal quality reviews and external compliance audits.</div></div>
+      <div class="hipaa-item"><div class="hipaa-item-icon">🔍</div><div class="hipaa-item-title">Audit Preparedness</div><div class="hipaa-item-text">Proactively conducts quality audits on coded records to identify gaps, discrepancies, and compliance risks before they become billing or regulatory issues.</div></div>
+    </div>
+    <div class="hipaa-disclaimer">&#9432; This professional profile contains no Protected Health Information (PHI). All patient data handled in a professional capacity is managed in strict accordance with HIPAA Privacy and Security Rules. Member ID #02337863 is an AAPC membership identifier and does not constitute PHI.</div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="section-label">Get in Touch</div>
+    <h2 class="section-title">Contact</h2>
+    <div class="section-divider"></div>
+    <div class="contact-grid">
+      <div class="contact-form-card">
+        <div class="form-row">
+          <div class="form-group"><label class="form-label">Name</label><input type="text" class="form-input" placeholder="Your full name"></div>
+          <div class="form-group"><label class="form-label">Email</label><input type="email" class="form-input" placeholder="your@email.com"></div>
+        </div>
+        <div class="form-group"><label class="form-label">Subject</label><input type="text" class="form-input" placeholder="e.g. Medical Coder Opportunity"></div>
+        <div class="form-group"><label class="form-label">Message</label><textarea class="form-input" placeholder="Your message..."></textarea></div>
+        <button class="btn-submit">Send Message</button>
+      </div>
+      <div class="contact-info">
+        <div class="contact-info-title">Let's Connect</div>
+        <div class="contact-info-sub">Open to opportunities in medical coding, revenue cycle management, risk adjustment, and healthcare compliance roles.</div>
+        <div class="contact-info-item">
+          <div class="contact-info-icon">✉️</div>
+          <div><div class="contact-info-label">Email</div><div class="contact-info-value"><a href="mailto:gsmarkole55@gmail.com">gsmarkole55@gmail.com</a></div></div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-info-icon">📞</div>
+          <div><div class="contact-info-label">Phone</div><div class="contact-info-value">+91-8459288585</div></div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-info-icon">🔗</div>
+          <div><div class="contact-info-label">LinkedIn</div><div class="contact-info-value"><a href="#">linkedin.com/in/ganeshmarkole</a></div></div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-info-icon">🏅</div>
+          <div><div class="contact-info-label">AAPC Member ID</div><div class="contact-info-value">02337863</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="footer-name">Ganesh Santosh Markole</div>
+      <div class="footer-cred">Certified Professional Coder (CPC) · AAPC #02337863</div>
+    </div>
+    <div class="footer-statement">"Committed to coding excellence, healthcare compliance, and patient data confidentiality."</div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Ganesh Santosh Markole. All rights reserved.</span>
+    <span>HIPAA Compliant &nbsp;·&nbsp; ICD-10-CM &nbsp;·&nbsp; CPT &nbsp;·&nbsp; HCPCS &nbsp;·&nbsp; HCC Risk Adjustment</span>
+  </div>
+</footer>
+
+</body>
+</html>
